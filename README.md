@@ -19,7 +19,7 @@ figure can be regenerated from the scripts in the repository.
 
 ## Writing
 
-[qwertylab.dev](https://qwertylab.dev): long-form technical posts, currently on AI
+[teravon.org](https://teravon.org): long-form technical posts, currently on AI
 hardware.
 
 ## Focus
